@@ -1,0 +1,2 @@
+Welcome to the weather_and_email_register_app wiki!
+Analyzes weather data. looking for: 1. The windiest month - (month and average wind speed) 2. The coldest month - (month and average temperature) 3. coldest day - (day and average temperature) 4. the warmest month - (month and average temperature) 5. The warmest day - (day and average temperature) 6. The wettest week - (period and rainfall)
